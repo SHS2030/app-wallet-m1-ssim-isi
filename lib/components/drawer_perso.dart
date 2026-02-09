@@ -41,6 +41,21 @@ class DrawerPerso extends StatelessWidget {
             },
           ),
           SizedBox(height: 20),
+          ListTile(
+            tileColor: Theme.of(context).colorScheme.onPrimary,
+            title: Text("Wallet"),
+            leading: Icon(Icons.wallet),
+            trailing: Icon(Icons.chevron_right),
+            onTap: () {
+              print("Navigation vers la page de Wallet");
+              Navigator.pushNamedAndRemoveUntil(
+                context,
+                '/page-wallet',
+                (predicate) => false,
+              );
+            },
+          ),
+          SizedBox(height: 20),
         ],
       ),
     );
